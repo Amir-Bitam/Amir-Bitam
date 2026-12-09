@@ -1,6 +1,6 @@
 # Hello, I'm BITAM Mohamed Amir <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px" height="30px" />
 
-#### BSc in computer science, master’s student in Visual Computing, Artificial Intelligence passionate and Game Developer.
+#### BSc in computer science, master’s student in Visual Computing, AI & Computer Vision Enthusiast.
 
 ## 🔧 Technologies & Tools
 <p align="left">
